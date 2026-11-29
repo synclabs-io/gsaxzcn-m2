@@ -1,7 +1,6 @@
 from fastapi import APIRouter
 
 from src.application.command.user_service_commands import (
-    AuthenticateUserCommand,
     RegisterUserCommand,
 )
 from src.presentation.deps import UserServiceDep
@@ -21,5 +20,5 @@ async def register_handler(
         password=body.password,
         name=body.name,
     )
-    await service.register_student(cmd)
+    await service.register(cmd)
     return UserRegisterResponse(success=True)

@@ -1,10 +1,19 @@
 from pydantic_settings import BaseSettings, SettingsConfigDict
-from pydantic import Field, EmailStr
+from pydantic import Field
 from functools import lru_cache
 
 class AdminConfig(BaseSettings):
-    email: EmailStr
-    password: str = Field(min_length=3)
+    email: str = Field(
+        alias="ADMIN_EMAIL"
+    )
+
+    password: str = Field(
+        min_length=3, alias="ADMIN_PASSWORD"
+    )
+
+    name: str = Field(
+        default="Admin", alias="ADMIN_NAME"
+    )
 
     model_config = SettingsConfigDict(
         env_file=".env",

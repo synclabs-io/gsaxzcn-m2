@@ -10,7 +10,7 @@ from src.presentation.deps import (
     _jwt_service,
     get_db_config,
 )
-from src.presentation.api.exception_handlers import setup_exception_handlers
+from src.presentation.api.exception_handlers import setup_exceptions_handlers
 from src.presentation.api.routers.auth import router as auth_router
 
 
@@ -40,5 +40,5 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-setup_exception_handlers(app)
+setup_exceptions_handlers(app)
 app.include_router(auth_router)

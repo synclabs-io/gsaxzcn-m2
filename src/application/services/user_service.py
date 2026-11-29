@@ -39,7 +39,7 @@ class UserService:
             user=self._repo._to_domain(user)
         )
 
-    async def ensure_default_admin(self, email: str, password: str) -> None:
+    async def ensure_default_admin(self, email: str, password: str, name: str) -> None:
         existing = await self._repo.get_by_email(email=email)
         if existing is not None:
             return
@@ -47,6 +47,6 @@ class UserService:
         await self._repo.create(
             email=email,
             hashed_password=await self._hasher.hash(password=password),
-            name="Admin",
+            name=name,
             is_admin=True,
         )

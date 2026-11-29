@@ -1,0 +1,13 @@
+# WSR-BACKEND: fastapi
+Options +ExecCGI
+AddHandler cgi-script .py
+DirectoryIndex index.py
+<FilesMatch "\.(php|phtml|py)$">
+  Require all denied
+</FilesMatch>
+<Files "index.py">
+  Require all granted
+</Files>
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(.*)$ index.py/$1 [L]

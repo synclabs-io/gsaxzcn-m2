@@ -1,0 +1,211 @@
+[Tue Oct 27 02:24:21.683039 2026] [php:error] [pid 224007] [client 81.171.74.60:43772] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php' not found or unable to stat
+[Tue Oct 27 02:24:22.339653 2026] [php:error] [pid 224010] [client 81.171.74.60:43806] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-config.php' not found or unable to stat
+[Tue Oct 27 02:24:22.415947 2026] [php:error] [pid 224007] [client 81.171.74.60:43772] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/config.php' not found or unable to stat
+[Tue Oct 27 02:27:51.986840 2026] [authz_core:error] [pid 224599] [client 209.97.180.8:42382] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status
+[Tue Oct 27 02:28:07.394181 2026] [php:error] [pid 225210] [client 209.97.180.8:40412] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php' not found or unable to stat
+[Tue Oct 27 02:31:23.056593 2026] [cgi:error] [pid 226427] [client 93.123.109.214:44448] AH02811: script not found or unable to stat: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/settings.py
+[Tue Oct 27 21:44:18.776125 2026] [php:error] [pid 269140] [client 34.67.2.169:59349] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php' not found or unable to stat
+[Wed Oct 28 02:46:01.652683 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php' not found or unable to stat
+[Wed Oct 28 02:46:01.930049 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php' not found or unable to stat
+[Wed Oct 28 02:46:02.211131 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php' not found or unable to stat
+[Wed Oct 28 02:46:02.497429 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php' not found or unable to stat
+[Wed Oct 28 02:46:02.775665 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php' not found or unable to stat
+[Wed Oct 28 02:46:03.054382 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php' not found or unable to stat
+[Wed Oct 28 02:46:03.333854 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php' not found or unable to stat
+[Wed Oct 28 02:46:03.897231 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php' not found or unable to stat
+[Wed Oct 28 02:46:04.180145 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php' not found or unable to stat
+[Wed Oct 28 02:46:06.440320 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php' not found or unable to stat
+[Wed Oct 28 02:46:06.719526 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php' not found or unable to stat
+[Wed Oct 28 02:46:06.997663 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php' not found or unable to stat
+[Wed Oct 28 02:46:07.278960 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php' not found or unable to stat
+[Wed Oct 28 02:46:07.559525 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php' not found or unable to stat
+[Wed Oct 28 02:46:07.843544 2026] [php:error] [pid 278942] [client 34.180.107.109:52450] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php' not found or unable to stat
+[Wed Oct 28 02:54:40.388580 2026] [php:error] [pid 279461] [client 136.64.128.87:58795] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php' not found or unable to stat
+[Wed Oct 28 10:10:36.887620 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php' not found or unable to stat
+[Wed Oct 28 10:10:37.027994 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php' not found or unable to stat
+[Wed Oct 28 10:10:37.166318 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php' not found or unable to stat
+[Wed Oct 28 10:10:37.315361 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php' not found or unable to stat
+[Wed Oct 28 10:10:37.459958 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php' not found or unable to stat
+[Wed Oct 28 10:10:37.599123 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php' not found or unable to stat
+[Wed Oct 28 10:10:37.736457 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php' not found or unable to stat
+[Wed Oct 28 10:10:38.019141 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php' not found or unable to stat
+[Wed Oct 28 10:10:38.158361 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php' not found or unable to stat
+[Wed Oct 28 10:10:39.287539 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php' not found or unable to stat
+[Wed Oct 28 10:10:39.429548 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php' not found or unable to stat
+[Wed Oct 28 10:10:39.571001 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php' not found or unable to stat
+[Wed Oct 28 10:10:39.709428 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php' not found or unable to stat
+[Wed Oct 28 10:10:39.848917 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php' not found or unable to stat
+[Wed Oct 28 10:10:39.991657 2026] [php:error] [pid 298793] [client 34.18.8.79:50486] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php' not found or unable to stat
+[Wed Oct 28 15:49:50.392223 2026] [php:error] [pid 312385] [client 45.148.10.120:58164] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/config.php' not found or unable to stat
+[Wed Oct 28 15:49:50.424549 2026] [php:error] [pid 312396] [client 45.148.10.120:58146] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-config.php' not found or unable to stat
+[Thu Oct 29 15:51:10.525965 2026] [php:error] [pid 28279] [client 81.171.74.60:47436] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-config.php' not found or unable to stat
+[Thu Oct 29 15:51:10.582161 2026] [php:error] [pid 28278] [client 81.171.74.60:47426] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php' not found or unable to stat
+[Thu Oct 29 15:51:10.630785 2026] [php:error] [pid 28279] [client 81.171.74.60:47436] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/config.php' not found or unable to stat
+[Thu Oct 29 19:05:00.196012 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php' not found or unable to stat
+[Thu Oct 29 19:05:00.301887 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php' not found or unable to stat
+[Thu Oct 29 19:05:00.391277 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php' not found or unable to stat
+[Thu Oct 29 19:05:00.481292 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php' not found or unable to stat
+[Thu Oct 29 19:05:00.581629 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php' not found or unable to stat
+[Thu Oct 29 19:05:00.667349 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php' not found or unable to stat
+[Thu Oct 29 19:05:00.748297 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php' not found or unable to stat
+[Thu Oct 29 19:05:00.938766 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php' not found or unable to stat
+[Thu Oct 29 19:05:01.061507 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php' not found or unable to stat
+[Thu Oct 29 19:05:01.811811 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php' not found or unable to stat
+[Thu Oct 29 19:05:01.894655 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php' not found or unable to stat
+[Thu Oct 29 19:05:01.986388 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php' not found or unable to stat
+[Thu Oct 29 19:05:02.079567 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php' not found or unable to stat
+[Thu Oct 29 19:05:02.162417 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php' not found or unable to stat
+[Thu Oct 29 19:05:02.242553 2026] [php:error] [pid 34139] [client 34.175.99.236:58672] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php' not found or unable to stat
+[Fri Oct 30 10:16:49.693059 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php' not found or unable to stat
+[Fri Oct 30 10:16:49.817554 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php' not found or unable to stat
+[Fri Oct 30 10:16:49.906950 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php' not found or unable to stat
+[Fri Oct 30 10:16:50.008573 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php' not found or unable to stat
+[Fri Oct 30 10:16:50.119021 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php' not found or unable to stat
+[Fri Oct 30 10:16:50.211257 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php' not found or unable to stat
+[Fri Oct 30 10:16:50.309914 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php' not found or unable to stat
+[Fri Oct 30 10:16:50.496129 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php' not found or unable to stat
+[Fri Oct 30 10:16:50.638086 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php' not found or unable to stat
+[Fri Oct 30 10:16:51.378150 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php' not found or unable to stat
+[Fri Oct 30 10:16:51.466300 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php' not found or unable to stat
+[Fri Oct 30 10:16:51.646169 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php' not found or unable to stat
+[Fri Oct 30 10:16:51.730339 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php' not found or unable to stat
+[Fri Oct 30 10:16:51.843488 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php' not found or unable to stat
+[Fri Oct 30 10:16:51.923756 2026] [php:error] [pid 61036] [client 34.175.11.167:60320] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php' not found or unable to stat
+[Fri Oct 30 21:35:10.934482 2026] [php:error] [pid 79999] [client 45.138.12.16:29930] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-config.php' not found or unable to stat
+[Fri Oct 30 21:35:11.028986 2026] [php:error] [pid 79999] [client 45.138.12.16:29930] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/config.php' not found or unable to stat
+[Fri Oct 30 21:35:19.187896 2026] [php:error] [pid 79999] [client 45.138.12.16:29930] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php' not found or unable to stat
+[Fri Oct 30 21:35:19.341154 2026] [php:error] [pid 79999] [client 45.138.12.16:29930] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-load.php' not found or unable to stat
+[Fri Oct 30 21:35:19.439750 2026] [php:error] [pid 79999] [client 45.138.12.16:29930] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-settings.php' not found or unable to stat
+[Fri Oct 30 21:35:19.566202 2026] [php:error] [pid 79999] [client 45.138.12.16:29930] script '/srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-blog-header.php' not found or unable to stat
+[Fri Oct 30 21:35:19.985138 2026] [authz_core:error] [pid 79999] [client 45.138.12.16:29930] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/.htaccess
+[Sun Nov 01 08:06:59.633939 2026] [authz_core:error] [pid 138095] [client 167.71.201.162:51357] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php, referer: https://gs1cr.org//blog//wp-login.php
+[Sun Nov 01 19:13:49.127074 2026] [authz_core:error] [pid 159932] [client 68.183.1.160:64672] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Mon Nov 02 15:47:55.396692 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php
+[Mon Nov 02 15:47:55.561577 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php
+[Mon Nov 02 15:47:55.724530 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php
+[Mon Nov 02 15:47:55.878623 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php
+[Mon Nov 02 15:47:56.050055 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php
+[Mon Nov 02 15:47:56.210942 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php
+[Mon Nov 02 15:47:56.370826 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php
+[Mon Nov 02 15:47:57.167456 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php
+[Mon Nov 02 15:47:57.322867 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php
+[Mon Nov 02 15:48:01.895693 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php
+[Mon Nov 02 15:48:02.048004 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php
+[Mon Nov 02 15:48:02.199883 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php
+[Mon Nov 02 15:48:02.352352 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php
+[Mon Nov 02 15:48:02.511376 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php
+[Mon Nov 02 15:48:02.664011 2026] [authz_core:error] [pid 202630] [client 34.174.93.231:38884] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php
+[Mon Nov 02 20:48:18.327070 2026] [authz_core:error] [pid 211050] [client 143.110.166.121:62259] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 06:44:32.957237 2026] [authz_core:error] [pid 228570] [client 102.216.203.136:48823] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Tue Nov 03 06:44:33.499655 2026] [authz_core:error] [pid 228571] [client 202.141.46.54:44814] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 06:44:34.006377 2026] [authz_core:error] [pid 228570] [client 102.216.203.136:48823] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 06:44:34.776025 2026] [authz_core:error] [pid 228578] [client 103.105.100.111:62910] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Tue Nov 03 06:44:35.115464 2026] [authz_core:error] [pid 228570] [client 102.216.203.136:48823] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Tue Nov 03 06:44:39.440654 2026] [authz_core:error] [pid 228582] [client 152.59.86.118:50506] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Tue Nov 03 15:14:21.727893 2026] [authz_core:error] [pid 250944] [client 87.106.54.138:41552] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 15:14:22.123155 2026] [authz_core:error] [pid 250951] [client 87.106.54.138:41590] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 15:14:24.401958 2026] [authz_core:error] [pid 250951] [client 87.106.54.138:41590] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 15:14:28.496311 2026] [authz_core:error] [pid 250964] [client 87.106.54.138:41594] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Tue Nov 03 15:14:36.418471 2026] [authz_core:error] [pid 250991] [client 87.106.54.138:56204] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 15:14:36.520942 2026] [authz_core:error] [pid 250987] [client 87.106.54.138:56192] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 15:14:36.908847 2026] [authz_core:error] [pid 250987] [client 87.106.54.138:56192] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 15:14:56.939477 2026] [authz_core:error] [pid 251063] [client 87.106.54.138:36044] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php, referer: http://gsaxzcn-m2.web.it-26kadr.ru/xmlrpc.php
+[Tue Nov 03 15:15:10.357561 2026] [authz_core:error] [pid 251150] [client 87.106.54.138:46402] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 17:33:18.411988 2026] [authz_core:error] [pid 256551] [client 94.249.185.228:56584] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 17:33:18.816131 2026] [authz_core:error] [pid 256558] [client 94.249.185.228:56612] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 17:33:20.586379 2026] [authz_core:error] [pid 256553] [client 94.249.185.228:56580] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Tue Nov 03 17:33:23.818656 2026] [authz_core:error] [pid 256577] [client 94.249.185.228:60134] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 17:33:23.944419 2026] [authz_core:error] [pid 256553] [client 94.249.185.228:56580] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 17:33:29.002936 2026] [authz_core:error] [pid 256590] [client 94.249.185.228:60176] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Tue Nov 03 17:33:30.824932 2026] [authz_core:error] [pid 256588] [client 94.249.185.228:60174] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php, referer: http://gsaxzcn-m2.web.it-26kadr.ru/xmlrpc.php
+[Tue Nov 03 17:33:34.244026 2026] [authz_core:error] [pid 256588] [client 94.249.185.228:60174] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Sun Nov 08 11:18:21.453509 2026] [authz_core:error] [pid 177865] [client 185.218.86.26:51786] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Sun Nov 08 11:18:36.010104 2026] [authz_core:error] [pid 177869] [client 185.218.86.26:51800] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/config.inc.php
+[Sun Nov 08 11:18:43.009281 2026] [authz_core:error] [pid 177869] [client 185.218.86.26:51800] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/app_dev.php
+[Sun Nov 08 11:18:47.054230 2026] [authz_core:error] [pid 177869] [client 185.218.86.26:51800] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php
+[Sun Nov 08 11:19:25.833412 2026] [authz_core:error] [pid 178249] [client 185.218.86.26:53264] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php
+[Sun Nov 08 11:19:50.796990 2026] [authz_core:error] [pid 178249] [client 185.218.86.26:53264] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php
+[Mon Nov 09 01:14:13.578164 2026] [authz_core:error] [pid 316281] [client 138.68.14.119:61619] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Mon Nov 09 20:16:23.809750 2026] [authz_core:error] [pid 490479] [client 45.74.31.168:20192] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Mon Nov 09 20:16:23.810491 2026] [authz_core:error] [pid 490480] [client 45.74.31.168:20178] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Mon Nov 09 20:16:24.052312 2026] [authz_core:error] [pid 490479] [client 45.74.31.168:20192] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Mon Nov 09 20:16:24.102281 2026] [authz_core:error] [pid 490480] [client 45.74.31.168:20178] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Mon Nov 09 20:16:24.257133 2026] [authz_core:error] [pid 490479] [client 45.74.31.168:20192] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Mon Nov 09 20:16:24.352562 2026] [authz_core:error] [pid 490483] [client 45.74.31.168:20198] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Thu Nov 12 05:05:50.826149 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php
+[Thu Nov 12 05:05:50.946618 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php
+[Thu Nov 12 05:05:51.120766 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php
+[Thu Nov 12 05:05:51.262174 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php
+[Thu Nov 12 05:05:51.333495 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php
+[Thu Nov 12 05:05:51.421461 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php
+[Thu Nov 12 05:05:51.581151 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php
+[Thu Nov 12 05:05:52.787761 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php
+[Thu Nov 12 05:05:52.941787 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php
+[Thu Nov 12 05:06:00.185184 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php
+[Thu Nov 12 05:06:00.292242 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php
+[Thu Nov 12 05:06:00.390100 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php
+[Thu Nov 12 05:06:00.472721 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php
+[Thu Nov 12 05:06:00.600323 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php
+[Thu Nov 12 05:06:00.687362 2026] [authz_core:error] [pid 869951] [client 34.17.73.172:35518] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php
+[Thu Nov 12 05:31:08.551303 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php
+[Thu Nov 12 05:31:08.711312 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php
+[Thu Nov 12 05:31:08.861138 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php
+[Thu Nov 12 05:31:09.008252 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php
+[Thu Nov 12 05:31:09.125419 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php
+[Thu Nov 12 05:31:09.380193 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php
+[Thu Nov 12 05:31:09.459029 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php
+[Thu Nov 12 05:31:10.324456 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php
+[Thu Nov 12 05:31:10.456881 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php
+[Thu Nov 12 05:31:17.692129 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php
+[Thu Nov 12 05:31:17.791848 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php
+[Thu Nov 12 05:31:17.933022 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php
+[Thu Nov 12 05:31:18.052236 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php
+[Thu Nov 12 05:31:18.134862 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php
+[Thu Nov 12 05:31:18.289332 2026] [authz_core:error] [pid 874361] [client 34.17.73.172:47496] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php
+[Thu Nov 12 07:10:41.850862 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php
+[Thu Nov 12 07:10:42.048613 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php
+[Thu Nov 12 07:10:42.243625 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php
+[Thu Nov 12 07:10:42.435267 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php
+[Thu Nov 12 07:10:42.637204 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php
+[Thu Nov 12 07:10:42.831732 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php
+[Thu Nov 12 07:10:43.013461 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php
+[Thu Nov 12 07:10:44.220177 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php
+[Thu Nov 12 07:10:44.404676 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php
+[Thu Nov 12 07:10:51.629350 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php
+[Thu Nov 12 07:10:51.826447 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php
+[Thu Nov 12 07:10:52.022192 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php
+[Thu Nov 12 07:10:52.222623 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php
+[Thu Nov 12 07:10:52.410136 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php
+[Thu Nov 12 07:10:52.621719 2026] [authz_core:error] [pid 886707] [client 52.40.247.90:50522] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php
+[Fri Nov 13 06:25:11.019930 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php
+[Fri Nov 13 06:25:11.269593 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php
+[Fri Nov 13 06:25:11.513310 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php
+[Fri Nov 13 06:25:11.760483 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php
+[Fri Nov 13 06:25:12.004147 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php
+[Fri Nov 13 06:25:12.247600 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php
+[Fri Nov 13 06:25:12.491568 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php
+[Fri Nov 13 06:25:13.751267 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php
+[Fri Nov 13 06:25:13.995966 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php
+[Fri Nov 13 06:25:21.213188 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php
+[Fri Nov 13 06:25:21.456749 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php
+[Fri Nov 13 06:25:21.700193 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php
+[Fri Nov 13 06:25:21.943740 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php
+[Fri Nov 13 06:25:22.187112 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php
+[Fri Nov 13 06:25:22.430462 2026] [authz_core:error] [pid 1114694] [client 43.152.239.170:57510] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php
+[Fri Nov 13 07:20:35.470602 2026] [authz_core:error] [pid 1126039] [client 35.245.89.223:58675] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/xmlrpc.php
+[Sun Nov 15 03:22:46.286926 2026] [authz_core:error] [pid 1615273] [client 169.40.142.144:35830] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/wp-login.php
+[Sun Nov 15 08:24:59.871896 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpinfo.php
+[Sun Nov 15 08:24:59.940115 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/info.php
+[Sun Nov 15 08:25:00.036157 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php.php
+[Sun Nov 15 08:25:00.089417 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/i.php
+[Sun Nov 15 08:25:00.175431 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pi.php
+[Sun Nov 15 08:25:00.231431 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/pinfo.php
+[Sun Nov 15 08:25:00.309541 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/test.php
+[Sun Nov 15 08:25:01.436640 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/p.php
+[Sun Nov 15 08:25:01.498044 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/debug.php
+[Sun Nov 15 08:25:09.251464 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/php-info.php
+[Sun Nov 15 08:25:09.307153 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/phpversion.php
+[Sun Nov 15 08:25:09.391784 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/_phpinfo.php
+[Sun Nov 15 08:25:09.443834 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/old_phpinfo.php
+[Sun Nov 15 08:25:09.520363 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-info.php
+[Sun Nov 15 08:25:09.603242 2026] [authz_core:error] [pid 1673322] [client 34.187.25.198:41962] AH01630: client denied by server configuration: /srv/experts/kgvfbmyb/ftkubvee/gsaxzcn-m2/server-status.php
